@@ -1,0 +1,22 @@
+a = 12
+b = 13
+if a<b:
+  print("nice")
+
+a = 12
+b = 13
+if a>b:
+  print("nice")
+elif a<b:
+  print('ok')
+
+a = 12
+b = 13
+if a>b:
+    print("nice")
+elif a==b:
+    print('ok')
+else:
+    print('josjis')
+
+catatan untuk if jika berdiri sendiri nilai variabel benar outputnya akan keluar elif maka tidak keluar
