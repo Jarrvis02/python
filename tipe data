@@ -1,0 +1,7 @@
+TIPE DATA DALAM PYTHON
+INTEGER, STREENG, FLOAT, BOOLEAN
+
+a=('bocil') str
+b=12 int
+c=1,2 float
+d= true or false bool
