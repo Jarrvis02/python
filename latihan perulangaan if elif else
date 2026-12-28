@@ -1,0 +1,7 @@
+a=float(input('suhu ruangan?: '))
+if a<18:
+    print("suhu dingin")
+elif a<=28:
+    print('suhunormal')
+else:
+    print('suhu panas')
