@@ -1,0 +1,5 @@
+roket=5
+while roket>0:
+    print(roket)
+    roket-=1
+print('meluncur')
